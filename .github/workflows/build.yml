@@ -13,9 +13,9 @@ jobs:
         with:
           submodules: recursive
       - name: Compile Vial firmware
-        run: qmk compile -kb mysplit -km vial
+        run: qmk compile -kb crkbd/rev4_0/standard -km vial
       - name: Upload firmware
         uses: actions/upload-artifact@v4
         with:
-          name: mysplit_vial_uf2
+          name: crkbd_vial_uf2
           path: .build/*.uf2
