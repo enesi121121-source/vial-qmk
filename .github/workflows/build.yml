@@ -1,0 +1,21 @@
+name: Build Vial-QMK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/qmk/qmk_cli
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Compile Vial firmware
+        run: qmk compile -kb mysplit -km vial
+      - name: Upload firmware
+        uses: actions/upload-artifact@v4
+        with:
+          name: mysplit_vial_uf2
+          path: .build/*.uf2
