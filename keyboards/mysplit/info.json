@@ -1,0 +1,82 @@
+{
+    "keyboard_name": "MySplit42",
+    "manufacturer": "Custom",
+    "url": "",
+    "maintainer": "custom",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "diode_direction": "COL2ROW",
+    "matrix_pins": {
+        "cols": ["GP6", "GP7", "GP8", "GP9", "GP20", "GP21"],
+        "rows": ["GP12", "GP3", "GP4", "GP5"]
+    },
+    "split": {
+        "enabled": true,
+        "serial": {
+            "driver": "vendor",
+            "pin": "GP13"
+        },
+        "matrix_pins": {
+            "right": {
+                "cols": ["GP6", "GP7", "GP5", "GP8", "GP9", "GP11"],
+                "rows": ["GP3", "GP10", "GP4", "GP2"]
+            }
+        }
+    },
+    "usb": {
+        "vid": "0xFEED",
+        "pid": "0x4242",
+        "device_version": "0.0.1"
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"matrix":, "x": 0, "y": 0},
+                {"matrix":, "x": 1, "y": 0},
+                {"matrix":, "x": 2, "y": 0},
+                {"matrix":, "x": 3, "y": 0},
+                {"matrix":, "x": 4, "y": 0},
+                {"matrix":, "x": 5, "y": 0},
+                {"matrix":, "x": 8, "y": 0},
+                {"matrix":, "x": 9, "y": 0},
+                {"matrix":, "x": 10, "y": 0},
+                {"matrix":, "x": 11, "y": 0},
+                {"matrix":, "x": 12, "y": 0},
+                {"matrix":, "x": 13, "y": 0},
+
+                {"matrix":, "x": 0, "y": 1},
+                {"matrix":, "x": 1, "y": 1},
+                {"matrix":, "x": 2, "y": 1},
+                {"matrix":, "x": 3, "y": 1},
+                {"matrix":, "x": 4, "y": 1},
+                {"matrix":, "x": 5, "y": 1},
+                {"matrix":, "x": 8, "y": 1},
+                {"matrix":, "x": 9, "y": 1},
+                {"matrix":, "x": 10, "y": 1},
+                {"matrix":, "x": 11, "y": 1},
+                {"matrix":, "x": 12, "y": 1},
+                {"matrix":, "x": 13, "y": 1},
+
+                {"matrix":, "x": 0, "y": 2},
+                {"matrix":, "x": 1, "y": 2},
+                {"matrix":, "x": 2, "y": 2},
+                {"matrix":, "x": 3, "y": 2},
+                {"matrix":, "x": 4, "y": 2},
+                {"matrix":, "x": 5, "y": 2},
+                {"matrix":, "x": 8, "y": 2},
+                {"matrix":, "x": 9, "y": 2},
+                {"matrix":, "x": 10, "y": 2},
+                {"matrix":, "x": 11, "y": 2},
+                {"matrix":, "x": 12, "y": 2},
+                {"matrix":, "x": 13, "y": 2},
+
+                {"matrix":, "x": 3.5, "y": 3},
+                {"matrix":, "x": 4.5, "y": 3},
+                {"matrix":, "x": 5.5, "y": 3},
+                {"matrix":, "x": 7.5, "y": 3},
+                {"matrix":, "x": 8.5, "y": 3},
+                {"matrix":, "x": 9.5, "y": 3}
+            ]
+        }
+    }
+}
